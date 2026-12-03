@@ -1,30 +1,24 @@
-<table>
-  <tr>
-    <td width="62%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-        <img src="assets/terminal-light.svg" width="620" alt="A terminal-style introduction to Muhammad Luthfi Fadil">
-      </picture>
-    </td>
-    <td width="38%" valign="top">
-      <h3><code>~ whoami</code></h3>
-      <pre>Muhammad Luthfi Fadil
-Information Systems student
-Developer · South Sumatra, Indonesia</pre>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-263238?style=flat-square&logo=typescript&logoColor=58a6ff" alt="TypeScript">
-        <img src="https://img.shields.io/badge/JavaScript-263238?style=flat-square&logo=javascript&logoColor=f0d76a" alt="JavaScript">
-        <img src="https://img.shields.io/badge/Python-263238?style=flat-square&logo=python&logoColor=73b7de" alt="Python">
-        <img src="https://img.shields.io/badge/PHP-263238?style=flat-square&logo=php&logoColor=aa9adf" alt="PHP">
-      </p>
-      <p>
-        <a href="https://www.linkedin.com/in/muhammad-luthfi-fadil-96bab3387"><img src="https://img.shields.io/badge/LinkedIn-263238?style=flat-square&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"></a>
-        <a href="https://instagram.com/lutpiuuww"><img src="https://img.shields.io/badge/Instagram-263238?style=flat-square&logo=instagram&logoColor=f0a6b9" alt="Instagram"></a>
-        <a href="mailto:muhammadluthfiaja41@gmail.com"><img src="https://img.shields.io/badge/Email-263238?style=flat-square&logo=gmail&logoColor=f0888a" alt="Email"></a>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/terminal-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/terminal-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+    <img src="assets/terminal-light.svg" width="900" alt="Terminal-style introduction to Muhammad Luthfi Fadil">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-263238?style=flat-square&logo=typescript&logoColor=58a6ff" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-263238?style=flat-square&logo=javascript&logoColor=f0d76a" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-263238?style=flat-square&logo=python&logoColor=73b7de" alt="Python">
+  <img src="https://img.shields.io/badge/PHP-263238?style=flat-square&logo=php&logoColor=aa9adf" alt="PHP">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-luthfi-fadil-96bab3387"><img src="https://img.shields.io/badge/LinkedIn-263238?style=flat-square&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"></a>
+  <a href="https://instagram.com/lutpiuuww"><img src="https://img.shields.io/badge/Instagram-263238?style=flat-square&logo=instagram&logoColor=f0a6b9" alt="Instagram"></a>
+  <a href="mailto:muhammadluthfiaja41@gmail.com"><img src="https://img.shields.io/badge/Email-263238?style=flat-square&logo=gmail&logoColor=f0888a" alt="Email"></a>
+</p>
 
 I study Information Systems at **Universitas Malikussaleh** and build web applications and AI experiments. Lately I have been working across TypeScript, JavaScript, Python, and PHP.
 

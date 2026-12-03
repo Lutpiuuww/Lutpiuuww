@@ -100,18 +100,53 @@ def terminal(p: dict[str, str]) -> str:
         ("Stack", "TypeScript / JavaScript / Python / PHP"),
         ("Learning", "Backend systems + cloud"),
     ]
-    parts = [rect(18, 18, 584, 304, p["panel"], 10, p["border"]),
-             t(40, 52, "lutpiuuww@github ~", p["accent"], 16, 700, mono=True),
-             f'<line x1="40" y1="67" x2="580" y2="67" stroke="{p["border"]}"/>']
+    parts = [rect(18, 18, 538, 304, p["panel"], 10, p["border"]),
+             t(36, 52, "lutpiuuww@github ~", p["accent"], 16, 700, mono=True),
+             f'<line x1="36" y1="67" x2="538" y2="67" stroke="{p["border"]}"/>']
     for index, (key, value) in enumerate(rows):
         y = 96 + index * 26
         parts.extend((
-            t(40, y, key, p["orange"], 14, mono=True),
-            f'<line x1="128" y1="{y-4}" x2="176" y2="{y-4}" stroke="{p["muted"]}" stroke-dasharray="2 5"/>',
-            t(190, y, value, p["text"], 14, mono=True),
+            t(36, y, key, p["orange"], 13, mono=True),
+            f'<line x1="116" y1="{y-4}" x2="158" y2="{y-4}" stroke="{p["muted"]}" stroke-dasharray="2 5"/>',
+            t(170, y, value, p["text"], 13, mono=True),
         ))
-    parts.append(t(40, 300, "~/building-things-that-work", p["blue"], 13, mono=True))
-    return wrap(parts, p, 620, 340)
+    parts.extend((
+        t(36, 300, "~/building-things-that-work", p["blue"], 13, mono=True),
+        t(590, 61, "~ whoami", p["text"], 21, 700, mono=True),
+        rect(590, 83, 288, 94, p["panel"], 7),
+        t(607, 111, "Muhammad Luthfi Fadil", p["text"], 14, mono=True),
+        t(607, 136, "Information Systems student", p["muted"], 12, mono=True),
+        t(607, 158, "Developer · South Sumatra", p["muted"], 12, mono=True),
+        t(590, 217, "TypeScript   JavaScript", p["blue"], 13, mono=True),
+        t(590, 244, "Python       PHP", p["accent"], 13, mono=True),
+        t(590, 298, "github.com/Lutpiuuww", p["muted"], 12, mono=True),
+    ))
+    return wrap(parts, p, 900, 340)
+
+
+def terminal_mobile(p: dict[str, str]) -> str:
+    rows = [
+        ("NAME", "Muhammad Luthfi Fadil"),
+        ("CAMPUS", "Universitas Malikussaleh"),
+        ("FOCUS", "Web applications + AI"),
+        ("STACK", "TypeScript / JS / Python / PHP"),
+        ("LEARNING", "Backend systems + cloud"),
+    ]
+    parts = [rect(12, 12, 306, 318, p["panel"], 9, p["border"]),
+             t(26, 39, "lutpiuuww@github ~", p["accent"], 14, 700, mono=True),
+             f'<line x1="26" y1="53" x2="304" y2="53" stroke="{p["border"]}"/>']
+    for index, (key, value) in enumerate(rows):
+        y = 77 + index * 48
+        parts.extend((t(26, y, key, p["orange"], 10, 700, mono=True),
+                      t(26, y + 19, value, p["text"], 13, mono=True)))
+    parts.extend((
+        rect(12, 344, 306, 112, p["panel"], 9, p["border"]),
+        t(26, 369, "~ whoami", p["text"], 16, 700, mono=True),
+        t(26, 394, "Information Systems student", p["muted"], 12, mono=True),
+        t(26, 416, "South Sumatra, Indonesia", p["muted"], 12, mono=True),
+        t(26, 440, "github.com/Lutpiuuww", p["blue"], 12, mono=True),
+    ))
+    return wrap(parts, p, 330, 470)
 
 
 def summary(user: dict, repos: list[dict], p: dict[str, str]) -> str:
@@ -226,6 +261,7 @@ def main() -> None:
     for mode, palette in PALETTES.items():
         cards = {
             "terminal": terminal(palette),
+            "terminal-mobile": terminal_mobile(palette),
             "summary": summary(user, repos, palette),
             "languages": languages(repos, palette),
             "projects": projects(repos, palette, args.user),
