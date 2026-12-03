@@ -2,6 +2,10 @@ name: Update profile cards
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - scripts/build_profile.py
+      - .github/workflows/update-profile.yml
   schedule:
     - cron: '17 3 * * *'
 
